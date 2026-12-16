@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: vazir;
+  background: linear-gradient(to right, #333, #888) no-repeat;
+  height: 195dvh;
+  scroll-behavior: smooth;
+}
+body:has(.input:checked) {
+  height: 245dvh;
+}
+a {
+  text-decoration: none;
+  color: #000;
+  background: #0fd;
+  border-radius: 8px;
+  padding: 0.3rem 0.5rem;
+  margin-top: 30px;
+}
+a:not(.aparat) {
+  display: inline-block;
+}
+li:not(:first-child) {
+  margin-top: 20px;
+}
+
+ul {
+  margin-right: 40px;
+}
+.img {
+  width: 700px;
+  height: 500px;
+  border-radius: 20px;
+  margin-top: 40px;
+  margin-right: 40px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6)),
+    url("../assets/images/google.png") no-repeat;
+  background-size: 750px;
+  background-position:
+    center,
+    -50px;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+.see-video {
+  position: relative;
+  bottom: 350px;
+  right: 350px;
+  color: #000;
+  background: #0ff;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transform: translateY(0);
+  transition: all 0.3s;
+}
+.see-video:hover {
+  background: #0cf;
+}
+/* Add font vazir */
+@font-face {
+  font-family: vazir;
+  src: url("../assets/fonts/Vazir.ttf") format("truetype");
+}
+table {
+  text-align: center;
+  display: block;
+  margin-top: 20px;
+}
+.aparat {
+  background: none;
+  border-radius: none;
+  width: 50px;
+}
+footer {
+  background: #fff;
+  margin-top: 100px;
+  height: 10rem;
+}
+.aparat:link {
+  color: blue;
+}
+.aparat:visited {
+  color: red;
+}
+.navbar {
+  margin: 20px 40px;
+  background: #fff;
+  padding: 30px;
+  position: fixed;
+  margin-right: 800px;
+  height: 400px;
+  width: 20%;
+  bottom: 20%;
+  border-radius: 20px;
+  border: 2px solid;
+  margin: auto 800px auto 0;
+
+}
+.navbar a {
+  display: block;
+}
+.navbar a:not(:first-child) {
+  margin-top: 50px;
+}
+.label {
+  user-select: none;
+}
+h3 {
+  display: inline;
+  font-size: 23px;
+}
+.play-list {
+  padding: 10px;
+  margin-top: 50px;
+  width: 300px;
+  background: linear-gradient(65deg, purple, red);
+  border-radius: 20px;
+  border: 2px solid #000;
+}
+.input:checked ~ .play {
+  display: block;
+}
+.play {
+  display: none;
+  border: 1px solid #111;
+  border-radius: 8px;
+  padding: 10px;
+  transition: all 0.5s;
+}
+.input {
+  display: none;
+}
+.div {
+  display: flex;
+  align-items: center;
+}
+.link-play {
+  margin-top: 20px;
+  display: inline-block;
+  background: orangered;
+  color: #fff;
+  width: 100%;
+  border: 1px solid #009;
+}
+svg {
+  cursor: pointer;
+}
